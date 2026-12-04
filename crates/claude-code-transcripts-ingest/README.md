@@ -1,12 +1,9 @@
 # claude-code-transcripts-ingest
 
-[![crates.io](https://img.shields.io/crates/v/claude-code-transcripts-ingest.svg)](https://crates.io/crates/claude-code-transcripts-ingest)
-[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
+[![crates.io](https://img.shields.io/crates/v/claude-code-transcripts-ingest.svg)](https://crates.io/crates/claude-code-transcripts-ingest) [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
 
-CLI that ingests every Claude Code transcript under `~/.claude/projects` into a
-DuckDB database, with a normalised schema suited for usage / cost analysis across
-sessions, subagents, tool calls, and cache tokens. Ships with an embedded viewer
-served over HTTP.
+CLI that ingests every Claude Code transcript under `~/.claude/projects` into a DuckDB database, with a normalised schema suited for usage / cost analysis across sessions, subagents, tool calls, and cache tokens.
+Ships with an embedded viewer served over HTTP.
 
 Installs the `cct` binary.
 
@@ -16,8 +13,7 @@ Installs the `cct` binary.
 cargo install claude-code-transcripts-ingest
 ```
 
-The `duckdb` dependency is bundled (built from C++ sources), so the install is
-self-contained but takes a minute or two the first time.
+The `duckdb` dependency is bundled (built from C++ sources), so the install is self-contained but takes a minute or two the first time.
 
 ## Quick start
 
@@ -114,8 +110,7 @@ Run `cct --help` / `cct <subcommand> --help` for the authoritative flag list.
 
 ## Library
 
-The transcript parser lives in [`claude-code-transcripts`](https://crates.io/crates/claude-code-transcripts)
-and can be used standalone without DuckDB.
+The transcript parser lives in [`claude-code-transcripts`](https://crates.io/crates/claude-code-transcripts) and can be used standalone without DuckDB.
 
 ## License
 

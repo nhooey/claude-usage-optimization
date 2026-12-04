@@ -1,16 +1,11 @@
 # claude-code-transcripts
 
-[![crates.io](https://img.shields.io/crates/v/claude-code-transcripts.svg)](https://crates.io/crates/claude-code-transcripts)
-[![docs.rs](https://img.shields.io/docsrs/claude-code-transcripts)](https://docs.rs/claude-code-transcripts)
-[![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
+[![crates.io](https://img.shields.io/crates/v/claude-code-transcripts.svg)](https://crates.io/crates/claude-code-transcripts) [![docs.rs](https://img.shields.io/docsrs/claude-code-transcripts)](https://docs.rs/claude-code-transcripts) [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](#license)
 
 Typed parser for Claude Code transcript JSONL files.
 
 Claude Code writes one JSON object per line into `~/.claude/projects/<slug>/<session>.jsonl`.
-This crate exposes strongly-typed `Entry` variants covering every line kind the current
-client emits (user, assistant, system, summary, attachments, progress, tool uses, tool
-results, usage blocks, cache tokens, etc.), plus a round-trip validator useful for
-catching schema drift when Claude Code ships new fields.
+This crate exposes strongly-typed `Entry` variants covering every line kind the current client emits (user, assistant, system, summary, attachments, progress, tool uses, tool results, usage blocks, cache tokens, etc.), plus a round-trip validator useful for catching schema drift when Claude Code ships new fields.
 
 ## Install
 
@@ -33,8 +28,7 @@ for line in text.lines().filter(|l| !l.is_empty()) {
 
 ## Round-trip validator
 
-Parse every line of a transcript and diff the re-serialized JSON against the original
-to detect unknown fields:
+Parse every line of a transcript and diff the re-serialized JSON against the original to detect unknown fields:
 
 ```rust,ignore
 let result = claude_code_transcripts::check_transcript(std::path::Path::new("session.jsonl"));

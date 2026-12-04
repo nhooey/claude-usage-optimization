@@ -1,8 +1,6 @@
 # Transcript Ingestion to DuckDB — Design Spec
 
-**Date:** 2026-04-15
-**Status:** Approved (pending user spec review)
-**Owner:** Alfredo V. Clemente
+**Date:** 2026-04-15 **Status:** Approved (pending user spec review) **Owner:** Alfredo V. Clemente
 
 ---
 

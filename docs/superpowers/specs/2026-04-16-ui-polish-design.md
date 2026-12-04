@@ -1,8 +1,7 @@
 # UI Polish — Full CSS Refresh
 
-**Date:** 2026-04-16
-**File:** `crates/claude-code-transcripts-ingest/web/index.html`
-**Scope:** CSS-only changes (the `<style>` block and one new `<link>` tag). No React component restructuring.
+**Date:** 2026-04-16 **File:** `crates/claude-code-transcripts-ingest/web/index.html` **Scope:** CSS-only changes (the `<style>` block and one new `<link>` tag).
+No React component restructuring.
 
 ## Goal
 

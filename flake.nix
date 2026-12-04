@@ -16,6 +16,14 @@
     treefmt-nix.url = "github:numtide/treefmt-nix";
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
 
+    document-skills = {
+      url = "github:nhooey/document-skills";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+        treefmt-nix.follows = "treefmt-nix";
+      };
+    };
+
     # rust-overlay reads rust-toolchain.toml so the pinned channel + components
     # are the single source of truth for the whole repo (cargo, clippy, rustfmt).
     rust-overlay.url = "github:oxalica/rust-overlay";
@@ -71,6 +79,10 @@
               "crates/*/web/dist/**"
               "crates/*/web/node_modules/**"
             ];
+            settings.formatter.markdown-sentence-per-line = {
+              command = pkgs.lib.getExe inputs.document-skills.packages.${system}.markdown-sentence-per-line;
+              includes = [ "*.md" ];
+            };
           };
 
           devshells.default = {
